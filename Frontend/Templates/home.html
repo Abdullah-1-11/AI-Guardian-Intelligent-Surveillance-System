@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Security</title>
+    <link rel="stylesheet" href="/Static/home_style.css">
+</head>
+
+<body>
+    <div class="camera">
+        <img src="/video" alt="Camera Not Opened" width="600">
+    </div>
+    <div class="button">
+        <button onclick="startcamera()">Start Camera</button>
+        <button onclick="closecamera()">Close Camera</button>
+        <a href="/alerts" class="btn alert-btn">Alerts</a>
+        <button onclick="logout()">Logout</button>
+        
+    </div>
+    <div class="response">
+        <p id="output"></p>
+    </div>
+    <script src="/Static/home_script.js"></script>
+</body>
+
+</html>

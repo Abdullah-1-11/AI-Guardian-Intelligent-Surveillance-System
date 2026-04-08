@@ -1,0 +1,115 @@
+/* ===== BODY & BACKGROUND ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0a0f1b, #02030c);
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* ===== ADMIN CONTAINER ===== */
+.admin {
+    background: rgba(0, 255, 200, 0.05);
+    padding: 40px;
+    border-radius: 25px;
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(0, 255, 200, 0.3);
+    box-shadow: 0 0 40px rgba(0, 255, 200, 0.25);
+    width: 350px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.admin:hover {
+    box-shadow: 0 0 60px rgba(0, 255, 200, 0.4);
+}
+
+/* ===== TITLE ===== */
+.admin h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #00ffc2;
+    text-shadow: 0 0 20px #00ffc2;
+}
+
+/* ===== FORM ===== */
+.form {
+    margin-top: 10px;
+}
+
+/* ===== INPUT FIELDS ===== */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    background: rgba(0, 255, 200, 0.1);
+    color: #ffffff;
+    font-size: 14px;
+    border: 1px solid rgba(0, 255, 200, 0.3);
+    box-shadow: 0 0 10px rgba(0, 255, 200, 0.2);
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+input:focus {
+    box-shadow: 0 0 20px #00ffc2;
+    border: 1px solid #00ffc2;
+}
+
+/* ===== LABEL ===== */
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* ===== BUTTON ===== */
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 14px;
+    border-radius: 35px;
+    border: none;
+    background: rgba(0, 255, 200, 0.1);
+    color: #00ffc2;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 255, 200, 0.3);
+    box-shadow: 0 0 15px rgba(0, 255, 200, 0.2);
+}
+
+button:hover {
+    background: #00ffc2;
+    color: #02030c;
+    box-shadow: 0 0 25px #00ffc2, 0 0 50px #00ffc2;
+    transform: translateY(-3px);
+}
+
+/* ===== ERROR MESSAGE ===== */
+p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: red;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+    .admin {
+        width: 90%;
+        padding: 25px;
+    }
+}

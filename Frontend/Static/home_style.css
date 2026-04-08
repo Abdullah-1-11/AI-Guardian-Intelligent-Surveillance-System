@@ -1,0 +1,92 @@
+/* ===== BODY & BACKGROUND ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0a0f1b, #02030c);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* ===== CAMERA CONTAINER ===== */
+.camera {
+    margin-top: 40px;
+    border-radius: 25px;
+    overflow: hidden;
+    border: 2px solid rgba(0, 255, 200, 0.4);
+    box-shadow: 0 0 50px rgba(0, 255, 200, 0.3);
+    transition: all 0.3s ease;
+}
+
+.camera img {
+    border-radius: 25px;
+    max-width: 700px;
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.camera img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 60px rgba(0, 255, 200, 0.5);
+}
+
+/* ===== BUTTONS ===== */
+.button {
+    margin-top: 25px;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+button, .btn {
+    padding: 14px 28px;
+    border-radius: 35px;
+    border: none;
+    background: rgba(0, 255, 200, 0.1);
+    color: #00ffc2;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(0, 255, 200, 0.3);
+    box-shadow: 0 0 15px rgba(0, 255, 200, 0.2);
+}
+
+button:hover, .btn:hover {
+    background: #00ffc2;
+    color: #02030c;
+    box-shadow: 0 0 25px #00ffc2, 0 0 50px #00ffc2;
+    transform: translateY(-3px);
+}
+
+/* ===== RESPONSE TEXT ===== */
+.response {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #00ffc2;
+    text-shadow: 0 0 15px #00ffc2;
+}
+
+/* ===== PAGE TITLE ===== */
+h1 {
+    margin-top: 20px;
+    font-size: 36px;
+    text-shadow: 0 0 25px #00ffc2, 0 0 50px #00ffc2;
+}
+
+/* ===== MEDIA QUERIES ===== */
+@media (max-width: 768px) {
+    .camera img {
+        max-width: 95%;
+    }
+
+    button, .btn {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
